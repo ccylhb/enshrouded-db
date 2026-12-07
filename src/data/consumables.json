@@ -4775,13 +4775,13 @@
   "stackSize": "",
   "duration": "30:00",
   "effects": [
-   "+ 25 Health",
-   "+ 20% Melee Damage"
+   "+ 20% Damage against Scavenger",
+   "+ 10% Poison Resistance"
   ],
   "crafter": "",
   "craftTime": "",
   "ingredients": [],
-  "description": "Offers a prayer to the ancient Vukah. If answered, the user receives a buff in stamina and strength.",
+  "description": "Offers a prayer to the ancient Vukah. If answered, the user will deal more damage against Scavengers and be fortified against their poison.",
   "image": "Sacred Vukah Scroll.png",
   "icon": "/icons/Sacred_Vukah_Scroll.png"
  },

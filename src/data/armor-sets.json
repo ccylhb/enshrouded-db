@@ -81,7 +81,7 @@
   "class": "ranged",
   "pieces": [],
   "summary": "The Ashwind Strider Set is a Armor set <div style=\"clear:both;\"></div>",
-  "icon": ""
+  "icon": "/icons/Ashwind_Strider_Set.png"
  },
  {
   "name": "Assassin Set",
@@ -111,7 +111,7 @@
    "Blackguard Boots"
   ],
   "summary": "The Blackguard Set is a level 15 Armor set for melee characters. The set pieces provide exceptional bonuses against the Shroud.",
-  "icon": ""
+  "icon": "/icons/Blackguard_Set.png"
  },
  {
   "name": "Bloodfeather Set",
@@ -126,7 +126,7 @@
    "Bloodfeather Shoes"
   ],
   "summary": "The Bloodfeather Set is a level 40 Armor set for ranged characters. It is intended for assassins. The set pieces reduce wet duration, which helps in the heavy water area of Veilwater Basin.",
-  "icon": ""
+  "icon": "/icons/Bloodfeather_Set.png"
  },
  {
   "name": "Brazen Bull Set",
@@ -150,7 +150,7 @@
   "class": "melee",
   "pieces": [],
   "summary": "The Crestflame Set is a Armor set that can be found in Cinder's Cradle. <div style=\"clear:both;\"></div>",
-  "icon": ""
+  "icon": "/icons/Crestflame_Set.png"
  },
  {
   "name": "Cutthroat Set",
@@ -159,7 +159,7 @@
   "class": "ranged",
   "pieces": [],
   "summary": "The Cutthroat Set is a Armor set <div style=\"clear:both;\"></div>",
-  "icon": ""
+  "icon": "/icons/Cutthroat_Set.png"
  },
  {
   "name": "Deadeye Set",
@@ -225,7 +225,7 @@
   "class": "melee",
   "pieces": [],
   "summary": "The Emberguard Set is a Armor set that can be found in Cinder's Cradle. <div style=\"clear:both;\"></div>",
-  "icon": ""
+  "icon": "/icons/Emberguard_Set.png"
  },
  {
   "name": "Flame Arcanist Set",
@@ -234,7 +234,7 @@
   "class": "magic",
   "pieces": [],
   "summary": "The Flame Arcanist Set is a Armor set <div style=\"clear:both;\"></div>",
-  "icon": ""
+  "icon": "/icons/Flame_Arcanist_Set.png"
  },
  {
   "name": "Fowler Set",
@@ -408,7 +408,7 @@
   "class": "magic",
   "pieces": [],
   "summary": "The Lifelock Set is a Armor set <div style=\"clear:both;\"></div>",
-  "icon": ""
+  "icon": "/icons/Lifelock_Set.png"
  },
  {
   "name": "Mage Set",
@@ -507,7 +507,7 @@
    "Omen Boots"
   ],
   "summary": "The Omen Set is a level 15 Armor set for magic characters. The set pieces provide exceptional bonuses against the Shroud.",
-  "icon": ""
+  "icon": "/icons/Omen_Set.png"
  },
  {
   "name": "Pearlfrost Mentor Set",
@@ -537,7 +537,7 @@
    "Plaguebringer Boots"
   ],
   "summary": "The Plaguebringer Set is a level 15 Armor set for ranged characters. The set pieces provide exceptional bonuses against the Shroud.",
-  "icon": ""
+  "icon": "/icons/Plaguebringer_Set.png"
  },
  {
   "name": "Quetzal Hunter Set",
@@ -552,7 +552,7 @@
    "Quetzal Hunter Shoes"
   ],
   "summary": "The Quetzal Hunter Set is a level 40 Armor set for ranged characters. It is intended for rangers. The set pieces reduce wet duration, which helps in the heavy water area of Veilwater Basin.",
-  "icon": ""
+  "icon": "/icons/Quetzal_Hunter_Set.png"
  },
  {
   "name": "Radiant Paladin Set",
@@ -679,7 +679,7 @@
    "Skull Stalker Shoes"
   ],
   "summary": "The Skull Stalker Set is a level 40 Armor set for ranged characters. It is intended for rangers. The set pieces reduce wet duration, which helps in the heavy water area of Veilwater Basin.",
-  "icon": ""
+  "icon": "/icons/Skull_Stalker_Set.png"
  },
  {
   "name": "Sky Specter Set",
@@ -688,7 +688,7 @@
   "class": "ranged",
   "pieces": [],
   "summary": "The Sky Specter Set is a Armor set <div style=\"clear:both;\"></div>",
-  "icon": ""
+  "icon": "/icons/Sky_Specter_Set.png"
  },
  {
   "name": "Soldier Set",
@@ -796,7 +796,7 @@
   "class": "",
   "pieces": [],
   "summary": "The Vorgoth's Soulbound Set is a set. <div style=\"clear:both;\"></div>",
-  "icon": ""
+  "icon": "/icons/Vorgoth_s_Soulbound_Set.png"
  },
  {
   "name": "Warden Set",
@@ -850,7 +850,7 @@
    "Waveborne Ritualist Boots"
   ],
   "summary": "The Waveborne Ritualist Set is a level 40 Armor set for magic characters. It is intended for healers. The set pieces reduce wet duration, which helps in the heavy water area of Veilwater Basin.",
-  "icon": ""
+  "icon": "/icons/Waveborne_Ritualist_Set.png"
  },
  {
   "name": "Wizard Set",
