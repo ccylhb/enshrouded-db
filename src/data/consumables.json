@@ -2428,8 +2428,12 @@
   "group": "Food",
   "rarity": "Uncommon",
   "stackSize": "",
-  "duration": "",
-  "effects": [],
+  "duration": "35:00",
+  "effects": [
+   "+40 Health",
+   "+8 Mana Regeneration",
+   "+12% Magic Damage"
+  ],
   "crafter": "Farmer",
   "craftTime": "1:00",
   "ingredients": [
@@ -2472,8 +2476,13 @@
   "group": "Food",
   "rarity": "Uncommon",
   "stackSize": "",
-  "duration": "",
-  "effects": [],
+  "duration": "35:00",
+  "effects": [
+   "+40 Health",
+   "+6 Stamina Regeneration",
+   "+12% Ranged Damage",
+   "+12% Dagger Damage"
+  ],
   "crafter": "Farmer",
   "craftTime": "1:00",
   "ingredients": [
@@ -3772,6 +3781,7 @@
   "stackSize": "",
   "duration": "40:00",
   "effects": [
+   "+ 12 Mana Regeneration",
    "+ 12% Ranged Damage",
    "+ 12% Dagger Damage"
   ],

@@ -136,27 +136,6 @@
   "icon": "/icons/Banebringer.png"
  },
  {
-  "name": "Barnacle Breaker",
-  "slug": "barnacle-breaker",
-  "type": "Two-Handed Greatsword",
-  "category": "Bows",
-  "level": "",
-  "attackSpeed": "0.77s",
-  "perks": [
-   "Renewal",
-   "Poison Damage",
-   "Cut Damage",
-   "Ruthless",
-   "Opportunistic"
-  ],
-  "source": [
-   "Fishing"
-  ],
-  "description": "Encrusted and grimy, but strong nevertheless. This greatsword can slash through roots and seaweed to free any watercraft from entanglement.",
-  "image": "Barnacle Breaker.png",
-  "icon": "/icons/Barnacle_Breaker.png"
- },
- {
   "name": "Bow",
   "slug": "bow",
   "type": "Bow",
@@ -5446,6 +5425,28 @@
   "icon": "/icons/Ancestral_Star.png"
  },
  {
+  "name": "Blessed Club",
+  "slug": "blessed-club",
+  "type": "Two-handed Club",
+  "category": "Two-handed Clubs",
+  "level": "40",
+  "attackSpeed": "0.7s",
+  "perks": [
+   "Blunt Damage",
+   "Magic Shock Damage",
+   "Blunt Damage",
+   "Retaliation",
+   "Sacred"
+  ],
+  "source": [
+   "Lore Weapon",
+   "Craftable"
+  ],
+  "description": "A club that was bathed in divine waters, thus acquiring a blessing of protection. Turns out blessings are less effective than cold, hard steel when caught in an ambush.",
+  "image": "Blessed Club.png",
+  "icon": "/icons/Blessed_Club.png"
+ },
+ {
   "name": "Club of Defiance",
   "slug": "club-of-defiance",
   "type": "Two-handed Club",
@@ -5584,29 +5585,6 @@
   "icon": "/icons/Spine_Splinter.png"
  },
  {
-  "name": "Sun Hammer",
-  "slug": "sun-hammer",
-  "type": "Two-handed Hammer",
-  "category": "Two-handed Clubs",
-  "level": "40",
-  "attackSpeed": "0.7s",
-  "perks": [
-   "Magic Fire Damage",
-   "Piercing Damage",
-   "Magic Fire Damage",
-   "Stamina Leech",
-   "Health Leech"
-  ],
-  "source": [
-   "Kindlewastes",
-   "Albaneve Summits",
-   "Veilwater Basin"
-  ],
-  "description": "The sun won't drown in the darkness of night. It will rise again.",
-  "image": "Sun Hammer.png",
-  "icon": "/icons/Sun_Hammer.png"
- },
- {
   "name": "Barbarian Greatsword",
   "slug": "barbarian-greatsword",
   "type": "Two-handed Greatsword",
@@ -5628,6 +5606,27 @@
   "description": "Miscreants, brutes, and evil doers of the past would often wield similar blades. Perhaps this weapon was forged in the shadows of a back alley and changed hands on the black market.",
   "image": "Barbarian Greatsword.png",
   "icon": "/icons/Barbarian_Greatsword.png"
+ },
+ {
+  "name": "Barnacle Breaker",
+  "slug": "barnacle-breaker",
+  "type": "Two-Handed Greatsword",
+  "category": "Two-handed Greatswords",
+  "level": "",
+  "attackSpeed": "0.77s",
+  "perks": [
+   "Renewal",
+   "Poison Damage",
+   "Cut Damage",
+   "Ruthless",
+   "Opportunistic"
+  ],
+  "source": [
+   "Fishing"
+  ],
+  "description": "Encrusted and grimy, but strong nevertheless. This greatsword can slash through roots and seaweed to free any watercraft from entanglement.",
+  "image": "Barnacle Breaker.png",
+  "icon": "/icons/Barnacle_Breaker.png"
  },
  {
   "name": "Chimerical Greatsword",
@@ -6331,28 +6330,6 @@
   "icon": "/icons/Battering_Ram_Hammer.png"
  },
  {
-  "name": "Blessed Club",
-  "slug": "blessed-club",
-  "type": "Two-handed Club",
-  "category": "Two-handed Hammers",
-  "level": "40",
-  "attackSpeed": "0.7s",
-  "perks": [
-   "Blunt Damage",
-   "Magic Shock Damage",
-   "Blunt Damage",
-   "Retaliation",
-   "Sacred"
-  ],
-  "source": [
-   "Lore Weapon",
-   "Craftable"
-  ],
-  "description": "A club that was bathed in divine waters, thus acquiring a blessing of protection. Turns out blessings are less effective than cold, hard steel when caught in an ambush.",
-  "image": "Blessed Club.png",
-  "icon": "/icons/Blessed_Club.png"
- },
- {
   "name": "Chieftain's Hammer",
   "slug": "chieftain-s-hammer",
   "type": "Two-handed Hammer",
@@ -6638,6 +6615,29 @@
   "description": "When your lure snagged on this, you thought you had caught the grand prize, the biggest fish of all! Instead, you reeled this hammer from the waves. It was a surprise, but not a disappointment... For the small starfish adorning this massive weapon sparks joy.",
   "image": "Starfish Swinger.png",
   "icon": "/icons/Starfish_Swinger.png"
+ },
+ {
+  "name": "Sun Hammer",
+  "slug": "sun-hammer",
+  "type": "Two-handed Hammer",
+  "category": "Two-handed Hammers",
+  "level": "40",
+  "attackSpeed": "0.7s",
+  "perks": [
+   "Magic Fire Damage",
+   "Piercing Damage",
+   "Magic Fire Damage",
+   "Stamina Leech",
+   "Health Leech"
+  ],
+  "source": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "description": "The sun won't drown in the darkness of night. It will rise again.",
+  "image": "Sun Hammer.png",
+  "icon": "/icons/Sun_Hammer.png"
  },
  {
   "name": "Tribal Hammer",
